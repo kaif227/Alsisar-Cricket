@@ -1,0 +1,66 @@
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        
+        .team-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .match-card {
+            background: linear-gradient(45deg, #f0f4f8, #e6effa);
+            border-left: 4px solid #3b82f6;
+        }
+        
+        .player-card {
+            transition: all 0.2s ease;
+        }
+        
+        .player-card:hover {
+            transform: scale(1.02);
+            background-color: #f1f5f9;
+        }
+        
+        .substitute-option {
+            opacity: 0.7;
+            border: 1px dashed #94a3b8;
+        }
+        
+        .active-player {
+            border-left: 3px solid #10b981;
+        }
+        
+        .stadium-marker {
+            width: 24px;
+            height: 24px;
+            background-color: #3b82f6;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .tabs-container {
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .tab {
+            transition: all 0.3s ease;
+        }
+        
+        .tab.active {
+            color: #3b82f6;
+            border-bottom: 2px solid #3b82f6;
+            margin-bottom: -2px;
+        }
